@@ -2,11 +2,12 @@
 #include <stdlib.h>
 #include <string.h>
 #include "telemetry.h"
+#define VERSION "1.0.0"
 
 int main(int argc, char **argv) {
 
     if (argc == 2 && strcmp(argv[1], "--version") == 0) {
-        printf("Mission Control 1.0\n");
+        printf("Mission Control %s\n", VERSION);
         return 0;
     }
     if (argc != 3) {
