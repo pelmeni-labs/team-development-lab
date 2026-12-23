@@ -4,6 +4,8 @@
 телеметрию миссии и ваш позывной из Evil Corp. Следуйте заданию семинара,
 чтобы дописать два шага в `.github/workflows/ci.yml` и опубликовать панель.
 
+
+
 ```bash
 make test check-data site report
 ```
