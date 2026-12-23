@@ -32,3 +32,4 @@ int main(int argc, char **argv) {
            mission_status_name(status));
     return status == MISSION_GO ? 0 : 1;
 }
+
