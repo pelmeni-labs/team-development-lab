@@ -21,3 +21,5 @@ artifacts/             отчёт и бинарник для GitHub Actions
 site/                  содержимое GitHub Pages
 .github/workflows/     CI и deploy
 ```
+
+- Справка: `./app --help`
