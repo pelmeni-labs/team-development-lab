@@ -4,18 +4,23 @@
 #include "telemetry.h"
 #define VERSION "1.0.0"
 
+static void print_usage(FILE *stream, const char *prog_name) {
+    fprintf(stream,
+            "Usage: %s [--version] [--help] <oxygen-percent> <reactor-temp-c>\n",
+            prog_name);
+}
+
 int main(int argc, char **argv) {
     if (argc == 2 && strcmp(argv[1], "--version") == 0) {
         printf("Mission Control %s\n", VERSION);
         return 0;
     }
     if (argc == 2 && strcmp(argv[1], "--help") == 0) {
-        printf("Usage: %s [--version] [--help] <oxygen-percent> <reactor-temp-c>\n", argv[0]);
+        print_usage(stdout, argv[0]);
         return 0;
     }
     if (argc != 3) {
-        fprintf(stderr,
-                "Usage: %s [--version] [--help] <oxygen-percent> <reactor-temp-c>\n", argv[0]);
+        print_usage(stderr, argv[0]);
         return 2;
     }
 
